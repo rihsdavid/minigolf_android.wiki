@@ -13,4 +13,4 @@ Dans un second temps l'application sera capable de garder une trace des différe
 * Une fois la partie terminée, les données sont ajoutées à une base de données externes.
 * Des statistiques pourront être affichées grâce à la base de donnée.
 ## Maquette
-[Maquette](files/minigolf-model.pdf "Maquette PDF")
+[Maquette](/files/minigolf-model.pdf "Maquette PDF")
