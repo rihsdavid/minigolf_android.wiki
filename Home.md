@@ -15,6 +15,6 @@ Dans un second temps l'application sera capable de garder une trace des différe
 ## Maquette
 [Maquette.pdf](files/minigolf-model.pdf "Maquette")
 ## Répartition des tâches
-David Rihs : Création des vues XML et des interactions entre elles (Activity, Fragment)
-Sol Rosca : Gestion du MVVM
+David Rihs : Création des vues XML et des interactions entre elles (Activity, Fragment)  
+Sol Rosca : Gestion du MVVM  
 Nathan Latino : Gestion des requêtes HTTP avec Fuel
